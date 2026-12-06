@@ -301,7 +301,7 @@
             <li>Prioridade máxima nas atualizações</li>
             <li>Participação em enquetes de conteúdo</li>
           </ul>
-          <a class="btn btn-ghost btn-block" data-plan="King — R$ 84,90 vitalício" href="#">Assinar King</a>
+          <a class="btn btn-ghost btn-block" data-plan="King — R$ 84,90 vitalício" data-remote-included="true" href="#">Assinar King</a>
         </article>
       </div>
 
@@ -471,7 +471,45 @@
   </form>
 </section>
 
-<script src="assets/js/main.js" defer></script>
+
+  <!-- ============ ETAPA DE OPCOES (instalacao remota) ============ -->
+  <div class="opts" id="opts" role="dialog" aria-modal="true" aria-labelledby="optsTitle" hidden>
+    <div class="opts-sheet">
+      <button class="opts-x" type="button" id="optsClose" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+
+      <p class="kicker">Seu pedido</p>
+      <h2 class="opts-title" id="optsTitle">Tudo certo até aqui?</h2>
+      <p class="opts-plan" id="optsPlan">—</p>
+
+      <div class="opts-block">
+        <label class="opt" id="optRemoteRow">
+          <input type="checkbox" id="optRemote">
+          <span class="opt-box" aria-hidden="true"></span>
+          <span class="opt-body">
+            <span class="opt-top">
+              <span class="opt-name">Instalação Remota</span>
+              <span class="opt-price" id="optRemotePrice">+ R$ 26,90</span>
+            </span>
+            <span class="opt-desc">Um técnico entra no seu PC pelo AnyDesk, instala o patch junto com você e confere se está tudo rodando. Você não precisa fazer nada.</span>
+          </span>
+        </label>
+      </div>
+
+      <div class="opts-total">
+        <span>Total</span>
+        <strong id="optsTotal">R$ 0,00</strong>
+      </div>
+
+      <button class="btn btn-primary btn-block" type="button" id="optsGo">
+        Continuar no WhatsApp <span class="arw">→</span>
+      </button>
+      <p class="opts-note">Pagamento e entrega pelo WhatsApp. Sem taxa escondida.</p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
 <script src="assets/js/bot.js" defer></script>
 </body>
 </html>
